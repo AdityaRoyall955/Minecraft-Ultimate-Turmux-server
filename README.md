@@ -17,9 +17,12 @@ A Termux-optimized Minecraft server management panel supporting common **Java** 
 - **📦 Auto-Detect** - Automatically detects latest Minecraft version from Paper/Purpur APIs!
 - **🆕 Auto-Version** - No hardcoded versions! Always gets latest from APIs!
 
-![Minecraft Version](https://shields.io)
-![Platform](https://shields.io)
-![License](https://shields.io)
+
+![Minecraft Version](https://img.shields.io/badge/Minecraft-1.26.x-brightgreen?logo=minecraft&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Termux%20%7C%20Android-blue?logo=android&logoColor=white)
+![GitHub Stars](https://img.shields.io/github/stars/AdityaRoyall955/Minecraft-Ultimate-Turmux-server?style=flat&logo=github)
+![GitHub Last Commit](https://img.shields.io/github/last-commit/AdityaRoyall955/Minecraft-Ultimate-Turmux-server)
+![License](https://img.shields.io/github/license/AdityaRoyall955/Minecraft-Ultimate-Turmux-server)
 
 
 ## Install 📥
